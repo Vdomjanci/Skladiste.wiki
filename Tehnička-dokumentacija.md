@@ -1,1 +1,51 @@
-xx
+# Specifikacija korisničkih zahtjeva
+
+## Namjena dokumenta
+
+Dokument je namijenjen članovima odjela i naručitelju aplikacije. Ovim dokumentom obuhvaćaju se funkcionalni i nefunkcionalni korisnički zahtjevi. Detaljnije će biti opisane funkcionalnosti aplikacije koje su navedene u README.md dokumentu i u Projektnoj dokumentaciji. Ovaj dokument kasnije bi bio koristan programerima, analitičarima i ostalim stručnim osobama.
+
+## Korisnici aplikacije
+
+Administrator – uloga koja može upravljati svim podacima u aplikaciji. 
+
+
+## Funkcionalni zahtjevi
+
+Prijava
+Unos, ažuriranje i brisanje podataka o zaposlenicima
+Unos, ažuriranje i brisanje podataka o opremi
+Unos, ažuriranje i brisanje podataka o opremi za otpis
+Unos, ažuriranje i brisanje podataka o zaduženju opreme
+Zaduženje i razduženje opreme
+Analiza – analiza opreme po vrsti, analiza opreme po nazivu.
+Obavijesti – ako je oprema neispravna i potrebno ju je poslati na servis aplikacija podsjeća da određena oprema još nije poslana na servis.
+Detaljniji opisi funkcionalnosti mogu se pronaći u projektnoj dokumentaciji ili README.md dokumentu.
+
+## Nefunkcionalni zahtjevi
+Sigurnost
+-Zaštita korisničkih podataka
+-U aplikaciju je moguće ući samo sa korisničkim imenom i lozinkom
+Performanse
+-Aplikacija mora u kratko vrijeme reagirati na radnje korisnika
+Dizajn
+-Korisničko sučelje mora biti user-friendly radi lakšeg snalaženja korisnika aplikacije
+Skalabilnost
+-Aplikacija mora zadovoljiti zahtjeve performanse i u slučaju povećanja korisnika aplikacije
+
+# Specifikacija dizajna proizvoda
+
+## Namjena aplikacije
+
+Aplikacija je namijenjena korisnicima koji ne žele gubiti vrijeme na odlazak u skladište samo kako bi otkrili da oprema koju žele izdati nije u ponudi, te kako bi se lakše vodio uvid kod koga se nalazi koja oprema. Svrha aplikacije je omogućiti korisnicima lakši dolazak do željene opreme.
+
+## Opseg projekta
+
+U ovom projektu bit će razvijen sustav za upravljanje skladištem, od strane administratora, te pregled opreme. Sustav će biti baziran na centraliziranoj bazi podataka koja će se, po dogovoru između isporučitelja i naručitelja aplikacije, nalaziti na serveru naručitelja.
+
+## Model podataka
+
+Ispod vidimo sliku ERA modela koji nam služi da prikažemo strukturu baze podataka koja će se koristiti u izradi aplikacije.
+
+## Rad s aplikacijom
+
+
