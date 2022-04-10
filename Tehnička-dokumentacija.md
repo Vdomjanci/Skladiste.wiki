@@ -7,17 +7,21 @@ Dokument je namijenjen članovima odjela i naručitelju aplikacije. Ovim dokumen
 ## Korisnici aplikacije
 
 Administrator – uloga koja može upravljati svim podacima u aplikaciji. 
-
+Zaposlenik – uloga koja ne može upravljati podacima u aplikaciji, osim zaposlenika IT odjela. Zaposlenici služe da bismo znali koja oprema je kod koga.
 
 ## Funkcionalni zahtjevi
 
-Prijava
+Prijava - omogućuje administratorima unos i provjeru stanja opreme
+Popis zaposlenika - služi da bismo jednostavnije imali uvid u opremu koja je zadužena kod određenog zaposlenika. 
+Popis opreme - omogućuje uvid u stanje slobodne opreme u lageru.
+Zaduženo/Razduženo - prikazuje uvid u opremu koja je izdana/vraćena od strane zaposlenika. 
+Otpis - nam pokazuje stanje opreme koja je nefunkcionalna.
 Unos, ažuriranje i brisanje podataka o zaposlenicima
 Unos, ažuriranje i brisanje podataka o opremi
 Unos, ažuriranje i brisanje podataka o opremi za otpis
 Unos, ažuriranje i brisanje podataka o zaduženju opreme
 Zaduženje i razduženje opreme
-Analiza – analiza opreme po vrsti, analiza opreme po nazivu.
+Analiza – analiza opreme po modelu, analiza opreme po nazivu, analiza zaposlenika po imenu.
 Obavijesti – ako je oprema neispravna i potrebno ju je poslati na servis aplikacija podsjeća da određena oprema još nije poslana na servis.
 Detaljniji opisi funkcionalnosti mogu se pronaći u projektnoj dokumentaciji ili README.md dokumentu.
 
@@ -40,7 +44,7 @@ Aplikacija je namijenjena korisnicima koji ne žele gubiti vrijeme na odlazak u 
 
 ## Opseg projekta
 
-U ovom projektu bit će razvijen sustav za upravljanje skladištem, od strane administratora, te pregled opreme. Sustav će biti baziran na centraliziranoj bazi podataka koja će se, po dogovoru između isporučitelja i naručitelja aplikacije, nalaziti na serveru naručitelja.
+U ovom projektu bit će razvijen sustav za upravljanje skladištem, od strane administratora, te pregled i upravljanje opremom. Sustav će biti baziran na centraliziranoj bazi podataka koja će se, po dogovoru između isporučitelja i naručitelja aplikacije, nalaziti na serveru naručitelja.
 
 ## Model podataka
 
