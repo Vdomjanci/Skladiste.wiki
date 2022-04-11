@@ -7,7 +7,10 @@ Projektna dokumentacija sadrži podatke o metodici razvoja softvera, proračun t
 # Metodika razvoja
 
 Za izradu ovog projekta izabran je vodopadni model. Prva faza odnosi se na planiranje projekta, odnosno u toj fazi je osmišljena i prijavljena tema. U drugoj fazi, analiza i utvrđivanje zahtjeva, izračunati su troškovi i napravljena ponuda. U fazi dizajna aplikacije napravljeni su UML dijagrami klasa, slučajeva korištenja, dijagrami aktivnosti i slijeda, ERA model te je izrađena dokumentacija projekta. U fazi implementacije izrađena je baza podataka i implementiran je kod. Zadnja faza je faza testiranja u kojoj se provjerava aplikacija i popravljaju se greške.
+
+
 # Terminski plan projekta
+
 Za izradu terminskog plana projekta koristila sam MS Project. Rad na projektu započinje 1.1.2022., a završetak rada predviđen je za 15.4.2022. Projekt je podijeljen na faze: Planiranje projekta, Analiza i specifikacija zahtjeva, Dizajn aplikacije, Implementacija i Testiranje. Ljudski resursi su samo Veronika Domjančić (ja) koja radim na ovom projektu. Od materijalnih resursa koristila sam svoja osobna računala. Radno vrijeme je neograničeno cijeli tjedan, otprilike nekoliko sati dnevno.
 
 
@@ -20,13 +23,6 @@ F02 | Unos, ažuriranje i brisanje podataka o zaposlenicima | Administrator ima 
 F03 | Unos, ažuriranje i brisanje podataka o opremi | Administrator je ovlašten za unos, ažuriranje i brisanje podataka o opremi koja ulazi i izlazi iz skladišta | Domjančić
 F03 | Unos, ažuriranje i brisanje podataka o opremi za otpis | Administrator je ovlašten za unos, ažuriranje i brisanje podataka o opremi koja izlazi iz skladišta | Domjančić
 F03 | Unos, ažuriranje i brisanje podataka o zaduženjima | Administrator je ovlašten za unos, ažuriranje i brisanje podataka o zaduženoj/razduženoj opremi koja ulazi i izlazi iz skladišta | Domjančić
-
-
-
-# Terminski plan projekta
-
-Za izradu terminskog plana projekta koristila sam MS Project. Rad na projektu započinje 1.1.2022., a završetak rada predviđen je za 15.4.2022. Projekt je podijeljen na faze: Planiranje projekta, Analiza i specifikacija zahtjeva, Dizajn aplikacije, Implementacija i Testiranje. Ljudski resursi su samo Veronika Domjančić (ja) koja radim na ovom projektu. Od materijalnih resursa koristila sam svoja osobna računala. Radno vrijeme je neograničeno cijeli tjedan, otprilike nekoliko sati dnevno.
-
 
 
 # Troškovnik
