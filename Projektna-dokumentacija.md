@@ -10,3 +10,29 @@ Za izradu ovog projekta izabran je vodopadni model. Prva faza odnosi se na plani
 # Terminski plan projekta
 Za izradu terminskog plana projekta koristila sam MS Project. Rad na projektu započinje 1.1.2022., a završetak rada predviđen je za 15.4.2022. Projekt je podijeljen na faze: Planiranje projekta, Analiza i specifikacija zahtjeva, Dizajn aplikacije, Implementacija i Testiranje. Ljudski resursi su samo Veronika Domjančić (ja) koja radim na ovom projektu. Od materijalnih resursa koristila sam svoja osobna računala. Radno vrijeme je neograničeno cijeli tjedan, otprilike nekoliko sati dnevno.
 
+
+## Specifikacija projekta
+
+Oznaka | Naziv | Kratki opis | Odgovorni član tima
+------ | ----- | ----------- | -------------------
+F01 | Prijava | Pravo na prijavu imaju samo administratori koji mogu upravljati istom.| Domjančić
+F02 | Unos, ažuriranje i brisanje podataka o zaposlenicima | Administrator ima ovlasti unosa podataka o zaposlenicima koji su zaposleni u poduzeću te pomoću tih informacija manipulirati opremom u skladištu |Domjančić
+F03 | Unos, ažuriranje i brisanje podataka o opremi | Administrator je ovlašten za unos, ažuriranje i brisanje podataka o opremi koja ulazi i izlazi iz skladišta | Domjančić
+F03 | Unos, ažuriranje i brisanje podataka o opremi za otpis | Administrator je ovlašten za unos, ažuriranje i brisanje podataka o opremi koja izlazi iz skladišta | Domjančić
+F03 | Unos, ažuriranje i brisanje podataka o zaduženjima | Administrator je ovlašten za unos, ažuriranje i brisanje podataka o zaduženoj/razduženoj opremi koja ulazi i izlazi iz skladišta | Domjančić
+
+
+
+# Terminski plan projekta
+
+Za izradu terminskog plana projekta koristila sam MS Project. Rad na projektu započinje 1.1.2022., a završetak rada predviđen je za 15.4.2022. Projekt je podijeljen na faze: Planiranje projekta, Analiza i specifikacija zahtjeva, Dizajn aplikacije, Implementacija i Testiranje. Ljudski resursi su samo Veronika Domjančić (ja) koja radim na ovom projektu. Od materijalnih resursa koristila sam svoja osobna računala. Radno vrijeme je neograničeno cijeli tjedan, otprilike nekoliko sati dnevno.
+
+
+
+# Troškovnik
+
+Troškovnik se nalazi na sljedećem linku: https://github.com/Vdomjanci/Skladiste/blob/main/Dokumenti/Tro%C5%A1kovnik.pdf
+
+# Ponuda
+
+Ponuda se nalazi na sljedećem linku: https://github.com/Vdomjanci/Skladiste/blob/main/Dokumenti/Ponuda.pdf
