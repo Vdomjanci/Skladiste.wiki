@@ -54,7 +54,7 @@ Ispod vidimo sliku ERA modela koji nam služi da prikažemo strukturu baze podat
 
 ## Rad s aplikacijom
 
-#Prijava
+# Prijava
 
 Na samom početku administrator se mora prijaviti sa svojim korisničkim imenom i lozinkom u aplikaciju.
 Na slici ispod prikazan je dijagrami aktivnosti za prijavu.
