@@ -15,7 +15,7 @@ Nakon što je administrator unio podatke o zaposleniku u bazu, isti se može pri
 
 ![Prijava podaci](https://github.com/Vdomjanci/Skladiste/blob/main/Slike/slikaPrijavaFormaa.png)
 
-Nakon unosa klikne na gumb Prijava i tada program provjerava ispravnost unesenih podataka. Ako su podaci neispravni program nas obavještava o pogrešci i ostajemo u formi Prijava dok se ne unesu točni podaci. Inače, prijava je uspješno završena i svi podaci su ispravno uneseni. 
+Nakon unosa klikne na gumb "Prijavi se" i tada program provjerava ispravnost unesenih podataka. Ako su podaci neispravni program nas obavještava o pogrešci i ostajemo u formi Prijava dok se ne unesu točni podaci. Inače, prijava je uspješno završena i svi podaci su ispravno uneseni. 
 
 ![Prijava pogresna](https://github.com/Vdomjanci/Skladiste/blob/main/Slike/slikaPogre%C5%A1naPrijava.png)
 
