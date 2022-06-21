@@ -1,6 +1,6 @@
 # Pokretanje programa
 
-Na samom početku kada pokrenemo program traži se Prijava. Otvara se forma Pocetna.
+Na samom početku kada pokrenemo program traži se Prijava. Otvara se forma Lager.
 
 ![Pocetna](https://github.com/Vdomjanci/Skladiste/blob/main/Slike/slikaPocetnaForma.png)
 
