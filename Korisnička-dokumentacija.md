@@ -67,7 +67,7 @@ Administrator može pregledati popis sve opreme. Otvara se forma Oprmea.
 
 Admin može pretraživati popis prema ključnoj riječi.
 
-![Pretrazi opremu](https://github.com/Vdomjanci/Skladiste/blob/main/Slike/slikaPretra%C5%BEivanjeZaposlenika.png)
+![Pretrazi opremu](https://github.com/Vdomjanci/Skladiste/blob/main/Slike/slikaPRetra%C5%BEivanjeOpreme.png)
 
 Admin može filtrirati popis prema tipu opreme.
 
