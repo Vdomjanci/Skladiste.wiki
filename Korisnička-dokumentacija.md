@@ -121,6 +121,7 @@ Naravno, tu imamo i mogućnost dodavanja novog zaduženja. Klikom na gumb "Dodaj
 ![Dodaj zaduznicu](https://github.com/Vdomjanci/Skladiste/blob/main/Slike/slikaDodajZaduzenje.png)
 
 Nakon što su svi podaci uneseni klikom na gumb Spremi program unosi novu zadužnicu. U slučaju kada ne želimo spremiti klikom na gumb Vrati natrag izlazimo iz forme.
+Ovdje, također, imamo mogućnost dodavanja datuma razduživanja. Datum razduživanja nam zapravo u ovom slučaju znači da ćemo tog datuma provjeriti stanje opreme koju je zadužio korisnik. Možemo staviti i predviđeni zavšetak rada u poduzeću za određenog korisnika datum razduživanja opreme. No, s obzirom da su to sve promjenjive situacije isti se može naknadno produžiti ili skratiti.
 
 
 # Otpis
