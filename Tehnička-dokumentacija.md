@@ -49,7 +49,7 @@ U ovom projektu bit će razvijen sustav za upravljanje skladištem, od strane ad
 
 Ispod vidimo sliku ERA modela koji nam služi da prikažemo strukturu baze podataka koja će se koristiti u izradi aplikacije.
 
-![Era](https://github.com/Vdomjanci/Skladiste/blob/main/Slike/Era.jpg)
+![Era](https://github.com/foivz/pi21-dbaric-vdomjanci-imikulic/blob/master/Documentation/ERAA.jpeg)
 
 ## Rad s aplikacijom
 
