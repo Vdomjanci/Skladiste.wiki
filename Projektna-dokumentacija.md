@@ -11,7 +11,7 @@ Za izradu ovog projekta izabran je vodopadni model. Prva faza odnosi se na plani
 
 # Terminski plan projekta
 
-Za izradu terminskog plana projekta koristila sam MS Project. Rad na projektu započinje 1.1.2022., a završetak rada predviđen je za 25.6.2022. Projekt je podijeljen na faze: Planiranje projekta, Analiza i specifikacija zahtjeva, Dizajn aplikacije, Implementacija i Testiranje. Ljudski resursi su samo Veronika Domjančić (ja) koja radim na ovom projektu. Od materijalnih resursa koristila sam svoja osobna računala. Radno vrijeme je neograničeno cijeli tjedan, otprilike nekoliko sati dnevno.
+Za izradu terminskog plana projekta koristila sam MS Project. Rad na projektu započinje 1.1.2022., a završetak rada predviđen je za 15.04.2022. Projekt je podijeljen na faze: Planiranje projekta, Analiza i specifikacija zahtjeva, Dizajn aplikacije, Implementacija i Testiranje. Ljudski resursi su samo Veronika Domjančić (ja) koja radim na ovom projektu. Od materijalnih resursa koristila sam svoja osobna računala. Radno vrijeme je neograničeno cijeli tjedan, otprilike nekoliko sati dnevno.
 
 
 ## Specifikacija projekta
