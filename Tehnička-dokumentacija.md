@@ -4,6 +4,7 @@
 
 Dokument je namijenjen članovima odjela i naručitelju aplikacije. Ovim dokumentom obuhvaćaju se funkcionalni i nefunkcionalni korisnički zahtjevi. Detaljnije će biti opisane funkcionalnosti aplikacije koje su navedene u README.md dokumentu i u Projektnoj dokumentaciji. Ovaj dokument kasnije bi bio koristan programerima, analitičarima i ostalim stručnim osobama.
 
+
 ## Korisnici aplikacije
 
 Administrator – uloga koja može upravljati svim podacima u aplikaciji. 
@@ -11,29 +12,40 @@ Administrator – uloga koja može upravljati svim podacima u aplikaciji.
 ## Funkcionalni zahtjevi
 
 Prijava - omogućuje administratorima unos i provjeru stanja opreme
+
 Popis zaposlenika - služi da bismo jednostavnije imali uvid u opremu koja je zadužena kod određenog zaposlenika. 
-Popis opreme - omogućuje uvid u stanje slobodne opreme u lageru.
-Zaduženo - prikazuje uvid u opremu koja je izdana kom zaposleniku. 
+
+Popis opreme - omogućuje uvid u stanje opreme u skladištu.
+
+Zaduženo - prikazuje uvid u opremu koja je izdana zaposleniku. 
+
 Otpis - nam pokazuje stanje opreme koja je nefunkcionalna.
+
 Unos, ažuriranje i brisanje podataka o zaposlenicima
+
 Unos, ažuriranje i brisanje podataka o opremi
+
 Unos, ažuriranje i brisanje podataka o opremi za otpis
+
 Unos, ažuriranje i brisanje podataka o zaduženju opreme
-Zaduženje opreme
-Analiza – analiza opreme po modelu, analiza opreme po nazivu, analiza zaposlenika po imenu.
-Obavijesti – ako je oprema neispravna i potrebno ju je poslati na servis aplikacija podsjeća da određena oprema još nije poslana na servis.
+
 Detaljniji opisi funkcionalnosti mogu se pronaći u projektnoj dokumentaciji ili README.md dokumentu.
 
+
 ## Nefunkcionalni zahtjevi
+
 Sigurnost
 -Zaštita korisničkih podataka
 -U aplikaciju je moguće ući samo sa korisničkim imenom i lozinkom
+
 Performanse
 -Aplikacija mora u kratko vrijeme reagirati na radnje korisnika
+
 Dizajn
 -Korisničko sučelje mora biti user-friendly radi lakšeg snalaženja korisnika aplikacije
 Skalabilnost
 -Aplikacija mora zadovoljiti zahtjeve performanse i u slučaju povećanja korisnika aplikacije
+
 
 # Specifikacija dizajna proizvoda
 
