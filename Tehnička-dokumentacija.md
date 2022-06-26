@@ -70,14 +70,14 @@ Ispod vidimo sliku ERA modela koji nam služi da prikažemo strukturu baze podat
 Na samom početku administrator se mora prijaviti sa svojim korisničkim imenom i lozinkom u aplikaciju.
 Na slici ispod prikazan je dijagrami aktivnosti za prijavu.
 
-![Prijava](https://github.com/Vdomjanci/Skladiste/blob/main/Slike/Prijava.png)
+![Prijava](https://github.com/Vdomjanci/Skladiste/blob/main/Slike/Untitled%20Diagram-Prijava.drawio.png)
 
 
 ### Kreiranje, ažuriranje i brisanje zaposlenika
 
 Administrator može ažurirati i brisati postojeće zaposlenike te dodavati nove. Na slici ispod vidi se dijagram aktivnosti za ovu funkcionalnost.
 
-![Zaposlenici](https://github.com/Vdomjanci/Skladiste/blob/main/Slike/Zaposlenici.png)
+![Zaposlenici](https://github.com/Vdomjanci/Skladiste/blob/main/Slike/Untitled%20Diagram-Zaposlenici1.drawio.png)
 
 
 ### Kreiranje, ažuriranje i brisanje opreme
