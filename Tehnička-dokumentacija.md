@@ -91,7 +91,7 @@ Administrator može ažurirati i brisati postojeću opremu te dodavati novu. Na 
 
 Administrator može ažurirati i brisati postojeću opremu te dodavati novu. Na slici ispod vidi se dijagram aktivnosti za ovu funkcionalnost.
 
-![Otpis](https://github.com/Vdomjanci/Skladiste/blob/main/Slike/Otpis.drawio.png)
+![Otpis](https://github.com/Vdomjanci/Skladiste/blob/main/Slike/Otpis.drawio1.png)
 
 
 ### Kreiranje, ažuriranje i brisanje zaduženja
@@ -99,3 +99,7 @@ Administrator može ažurirati i brisati postojeću opremu te dodavati novu. Na 
 Administrator može ažurirati, brisati i dodati nova zaduženja opreme za određenog zaposlenika . Na slici ispod vidi se dijagram aktivnosti za ovu funkcionalnost.
 
 ![Zaduženo](https://github.com/Vdomjanci/Skladiste/blob/main/Slike/Zadu%C5%BEeno.drawio.png)
+
+Na slici ispod prikazan je dijagram slučajeva korištenja.
+
+![UseCase](https://github.com/Vdomjanci/Skladiste/blob/main/Slike/usecase0.drawio.png)
