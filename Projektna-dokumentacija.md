@@ -6,7 +6,7 @@ Projektna dokumentacija sadrži podatke o metodici razvoja softvera, proračun t
 
 # Metodika razvoja
 
-Za izradu ovog projekta izabran je vodopadni model. Prva faza odnosi se na planiranje projekta, odnosno u toj fazi je osmišljena i prijavljena tema. U drugoj fazi, analiza i utvrđivanje zahtjeva, izračunati su troškovi i napravljena ponuda. U fazi dizajna aplikacije napravljeni su dijagrami aktivnosti i slijeda, ERA model te je izrađena dokumentacija projekta. U fazi implementacije izrađena je baza podataka i implementiran je kod. Zadnja faza je faza testiranja u kojoj se provjerava aplikacija i popravljaju se greške.
+Za izradu ovog projekta izabran je vodopadni model. Prva faza odnosi se na planiranje projekta, odnosno u toj fazi je osmišljena i prijavljena tema. U drugoj fazi, analiza i utvrđivanje zahtjeva, izračunati su troškovi i napravljena ponuda. U fazi dizajna aplikacije napravljeni su dijagrami aktivnosti i dijagram slučajeva korištenja, ERA model te je izrađena dokumentacija projekta. U fazi implementacije izrađena je baza podataka i implementiran je kod. Zadnja faza je faza testiranja u kojoj se provjerava aplikacija i popravljaju se greške.
 
 
 # Terminski plan projekta
